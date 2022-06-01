@@ -175,8 +175,6 @@ Weld two vertices together without moving the attached face. Can cause deformati
   * <Int> tv2 : Map vertex 2.
   * <Int> currentChannel : The map channel where data is written to.
   * <Type> type : The type of the object being worked on (usually Editable_Mesh and Editable_Poly).
-* Return
-  * <Void>
 
 ***
 
@@ -191,8 +189,6 @@ Adds a map onto the object, places the gizmo's position matrix in the center and
   * <Int> type : Type of UVW map to add to the object.
   * <Node> obj : Selected object to add a map onto.
   * <Type> type : The type of the object being worked on (usually Editable_Mesh and Editable_Poly).
-* Return
-  * <Void>
 
 ***
 
@@ -207,5 +203,3 @@ Resize the selection to fit the given pixel ratio.
   * <Modifier> unwrap : Unwrap UVW modifier used for resizing.
   * <Type> type : The type of the object being worked on (usually Editable_Mesh and Editable_Poly).
   * <Bool> moveToCenter : If the resized face cluster should be moved at the center of the UV map.
-* Return
-  * <Void>
