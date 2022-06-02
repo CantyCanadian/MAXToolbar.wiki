@@ -120,4 +120,22 @@ These buttons are there to help with some operations that needs to be done befor
 - You can use painting as normal. However, filling is disabled due to the operation taking too long to do, creating a chance for 3DS Max to crash. This warning is caused by having a selected object with over 7350 faces (35x35x35 cube). You can define a filling area using the Selection option, but you'll be faced with the same face count limit.
 
 09 Issues during resize
-- Three possibilities. **1**, you're not in polygon selection mode in your Unwrap_UVW. **2**, you've selected an ngon as a resize target. 3, the safeguards to prevent misuse somehow got bypassed. If it's the latter, please declare it as a bug.
+- Three possibilities. **1**, you're not in polygon selection mode in your Unwrap_UVW. **2**, you've selected an ngon as a resize target. **3**, the safeguards to prevent misuse somehow got bypassed. If it's the latter, please declare it as a bug.
+
+# Checker Texture
+
+![image](https://user-images.githubusercontent.com/7960042/171532888-038c35cf-728a-47f3-bbb4-8f9a9bd87949.png)
+
+Select your mesh and click "Apply Checker". Doing so will apply a temporary material that can be removed by unselecting the option. While the tool is designed to remember your material, please make sure to always backup your original material to prevent unforeseen deletion.
+
+_Note : This only works on an Editable Poly object. You have to convert to one before using this tool._
+
+# Pixel Ratio
+
+While in UV edition mode (with the UV window open), select a cluster of uv polys, then click Resize. This will resize the cluster based on the object's actual physical size in meters, based on the given parameters.
+
+_Note : This only works on an Editable Poly object. You have to convert to one before using this tool._
+
+# Strip Flattener
+
+While in UV edition mode (with the UV window open), select a strip of polys using all of their inner edges. Then, by selecting your Angle type and clicking flatten, it'll flatten out the strip into one long line.
